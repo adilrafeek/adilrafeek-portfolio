@@ -1,0 +1,22 @@
+
+.hero h1{position:relative}
+.hero h1.dotted b:first-child,.hero h1.dotted b:first-child *{color:transparent!important;-webkit-text-fill-color:transparent!important}
+.hero h1.dotted{cursor:crosshair;-webkit-tap-highlight-color:transparent}
+.hero h1 canvas.dots{position:absolute;left:-60px;top:-60px;pointer-events:none;max-width:none}
+body:not(.cx-page) .card.tilt{position:relative;transform-style:preserve-3d;will-change:transform;transition:border-color .25s ease-in-out}
+.card .glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s ease-in-out;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.16),transparent 60%)}
+.card.tilt:hover .glare{opacity:1}
+
+.hero{overflow-x:clip}
+.hero>div{min-width:0;max-width:100%}
+.btn i{flex:none}
+@media(max-width:360px){body:not(.cx-page) nav .btn{font-size:14px;padding:4px 5px 4px 12px}}
+.hero h1 em.dia{font-style:normal;display:inline-block;color:#f4f4f5}
+.hero h1 em.dia.run{background:linear-gradient(90deg,#f4f4f5 0 33.3%,#60a5fa 39%,#22d3ee 44%,#f472b6 50%,#fb7185 56%,#fbbf24 61%,transparent 66.6%) 100% 0/300% 100% no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-bottom:.12em;margin-bottom:-.12em;animation:dia 1.2s cubic-bezier(.65,0,.35,1) forwards}
+@keyframes dia{to{background-position:0 0}}
+
+html:has(body.cx-page),body.cx-page{overflow-x:clip}
+body.cx-page .cx-title{position:relative}
+body.cx-page .cx-title.dotted,body.cx-page .cx-title.dotted span{color:transparent!important;-webkit-text-fill-color:transparent!important}
+body.cx-page .cx-title.dotted{cursor:crosshair;-webkit-tap-highlight-color:transparent}
+.cx-title canvas.dots{position:absolute;left:-60px;top:-60px;pointer-events:none;max-width:none}

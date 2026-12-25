@@ -1,0 +1,11 @@
+
+.phonewall .iph{position:relative;aspect-ratio:1176/2418;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+.phonewall .iph img{position:absolute;left:4.337%;top:1.737%;width:91.327%;height:96.526%;border-radius:14.432% / 6.641%;aspect-ratio:auto}
+.phonewall .iph::after{content:"";position:absolute;background:url(/img/iphone18.webp) center/100% 100% no-repeat;pointer-events:none;z-index:10;inset:0}
+.flow.phone .stage,.proto.phone .stage,.device .proto.phone .stage,.protopage .proto.phone .stage{position:relative;aspect-ratio:1176/2418;background:none;border:0;border-radius:0;box-shadow:none;padding:0}
+.flow.phone .stage .screen,.proto.phone .stage .screen{inset:1.737% 4.337% 1.737% 4.337%;border-radius:14.432% / 6.641%}
+.proto.phone .stage .screen .scroll{border-radius:0}
+.flow.phone .stage::after,.proto.phone .stage::after{content:"";position:absolute;background:url(/img/iphone18.webp) center/100% 100% no-repeat;pointer-events:none;z-index:10;inset:0}
+body .bapp .bphone{overflow:visible;background:none;box-shadow:none;border:0;border-radius:0;margin:18px auto}
+body .bapp .bphone iframe{border-radius:58.0px}
+body .bapp .bphone::after{content:"";position:absolute;background:url(/img/iphone18.webp) center/100% 100% no-repeat;pointer-events:none;z-index:10;left:-4.749%;right:-4.749%;top:-1.799%;bottom:-1.799%}

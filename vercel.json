@@ -1,0 +1,1 @@
+{"framework": null, "buildCommand": "", "outputDirectory": ".", "cleanUrls": true, "redirects": [{"source": "/work", "destination": "/#work", "permanent": false}, {"source": "/work/hyperface-dashboard-redesign", "destination": "/work/hyperface-dashboard", "permanent": false}], "rewrites": [{"source": "/burner-app/:path*", "destination": "/burner-app"}]}
